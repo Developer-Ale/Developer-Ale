@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá, mundo! Sou o Alexandre 👋
 
-<!--
-**Developer-Ale/Developer-Ale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo(a) ao meu perfil no GitHub! 
 
-Here are some ideas to get you started:
+Atualmente atuo em **Vendas B2B** e sou estudante de **Engenharia de Software**. Estou em uma jornada consistente de transição de carreira para a área de tecnologia, combinando minha visão estratégica de negócios com o desenvolvimento técnico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stacks & Ferramentas em Estudo
+
+Em vez de uma lista gigante, meu foco atual está em construir uma base técnica sólida nas seguintes tecnologias:
+
+* **Linguagens & Web:** JavaScript, Java, Python, HTML5, CSS3.
+* **Bancos de Dados & Dados:** Conceitos de SQL, Banco de Dados Relacionais e Business Intelligence (BI).
+* **Fundamentos:** Lógica de Programação, Algoritmos e Orientação a Objetos, Estrutura de dados Arquitetura de software, Design, Padrões de projeto, Redes de computadores, Verbos HTTP, Comunicações de sistemas, Sistemas operacionais, Teste de qualidade de software, Cloud
+Segurança.
+* **Ferramentas:** Git, GitHub, VS Code, LLMs.
+
+---
+
+### 🎯 Interesses de Desenvolvimento & Projetos
+
+* **Full Stack Development:** Construção de aplicações ponta a ponta.
+* **Engenharia de Software:** Arquitetura de código, boas práticas e solução de problemas reais.
+* **Análise & Modelagem de Dados:** Estruturação de dados para geração de inteligência de negócios.
+
+---
+
+### 🌱 Filosofia de Trabalho & Aprendizado
+
+Movido por **curiosidade e disciplina**, busco evoluir um pouco todos os dias. Valorizo a **honestidade, a humildade e o trabalho colaborativo**, acreditando que o crescimento real acontece em equipe.
+
+---
+
+### 📫 Vamos nos conectar?
+
+* 💼 **LinkedIn:** [Acesse meu perfil no LinkedIn](https://www.linkedin.com/in/alexandre-ruthes-de-oliveira-2a88351b6/)
+* ✉️ **E-mail:** [Entre em contato por email](mailto:alexandre.ruthes@outlook.com)
+* 📱 **WhatsApp:** [Fale comigo no WhatsApp](https://wa.me/5541996322286)
+
+---
+*“A constante evolução supera a perfeição.”*
