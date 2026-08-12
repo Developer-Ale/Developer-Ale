@@ -26,6 +26,18 @@ Segurança.
 
 ---
 
+### 🚀 Projetos em Destaque
+
+#### 1. [site-nutri-geo](https://github.com/Developer-Ale/site-nutri-geo)
+* **Descrição:** Landing page criada para campanha de marketing de minhas esposa. Para capturar leads, e dar notoriedade para seu trabalho *Projeto prático para front-end*.
+* **Tecnologias:** `JavaScript`, `TypeScript`, `React`, `Next.Js`, `HTML/CSS`.
+* **Link do Repositório:** [Acessar Projeto 1](https://github.com/Developer-Ale/site-nutri-geo)
+
+#### 2. [meu-primeiro-site](https://github.com/Developer-Ale/meu-primeiro-site)
+* **Descrição:** Meu primeiro desenvolvimento completo para site.
+* **Tecnologias:** `JavaScript`, `TypeScript`, `React`, `Next.Js`, `HTML/CSS`.
+* **Link do Repositório:** [Acessar Projeto 2](https://github.com/Developer-Ale/meu-primeiro-site)
+
 ### 🌱 Filosofia de Trabalho & Aprendizado
 
 Movido por **curiosidade e disciplina**, busco evoluir um pouco todos os dias. Valorizo a **honestidade, a humildade e o trabalho colaborativo**, acreditando que o crescimento real acontece em equipe.
